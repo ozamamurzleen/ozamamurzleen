@@ -40,7 +40,7 @@ Shipped and running right now, not demos.
 
 ## Currently building
 
-- 🌳 **[Chhaon Talay](https://hanianoorworld.com/chhaon-talay)** · premium flexible childcare in Lahore. Book by the hour, the day or the evening, watch your child's room live, and pick up with a one-time code. Spec, design and build plan are done; the parent app, staff tablet and admin console start once the founding families are in.
+- 🌳 **[Chhaon Talay](https://hanianoorworld.com/chhaon-talay)** · premium flexible childcare in Lahore. Book by the hour, the day or the evening, watch your child's room live, and pick up with a one-time code. A parent app, a staff tablet and an admin console, designed and planned, with the build next.
 - 🔐 **KnowInn, next up** · a Private room switch that encrypts the board, PDF marks and comments in the browser too, an attendance log for tutors, and a Revision Pack with practice questions.
 
 ## How I build
@@ -68,7 +68,7 @@ Shipped and running right now, not demos.
 - Running Frontendex: building products for clients and for ourselves
 - Taking KnowInn from launch to its first paying study groups
 - Shipping Slipwise, Skuma and Frontendex Studio as small, focused tools that each do one job well
-- Getting Chhaon Talay ready for its founding families
+- Building Chhaon Talay, flexible childcare for Lahore parents
 
 ## Connect with me
 
