@@ -8,6 +8,8 @@
 
 I take a product from a blank page to people paying for it: the spec, the design, the frontend, the API, the infra and the security pass. One person, a fleet of Claude Code agents, and a rule that nothing ships without tests.
 
+🧊 **Walk through my [3D resume](https://osama.frontendex.com)**
+
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
@@ -74,6 +76,7 @@ I'm most active on LinkedIn and X: that's the best place to reach me for a proje
 
 <p align="left">
   <a href="https://www.linkedin.com/in/osama-mursleen-20055456/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://osama.frontendex.com"><img src="https://img.shields.io/badge/3D%20Resume-Open-7C3AED?style=for-the-badge&logo=threedotjs&logoColor=white" /></a>
   <a href="https://x.com/o_mursleen"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://frontendex.com"><img src="https://img.shields.io/badge/Frontendex-Visit-111111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://stackoverflow.com/users/2633871/maverickosama92"><img src="https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" /></a>
@@ -81,4 +84,5 @@ I'm most active on LinkedIn and X: that's the best place to reach me for a proje
 
 🔗 [linkedin.com/in/osama-mursleen-20055456](https://www.linkedin.com/in/osama-mursleen-20055456/)
 🐦 [@o_mursleen](https://x.com/o_mursleen)
+🧊 [osama.frontendex.com](https://osama.frontendex.com) (3D resume)
 🌐 [frontendex.com](https://frontendex.com)
