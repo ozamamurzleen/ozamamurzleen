@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Osama Mursleen, founder of Frontendex. Products shipped end to end.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#10233A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+  <circle cx="1120" cy="70" r="180" fill="#2DD4BF" fill-opacity="0.08"/>
+  <circle cx="1010" cy="300" r="140" fill="#60A5FA" fill-opacity="0.08"/>
+  <text x="72" y="118" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="2">FOUNDER · FRONTENDEX · PAKISTAN</text>
+  <text x="70" y="190" fill="#F8FAFC" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700">Osama Mursleen</text>
+  <rect x="72" y="214" width="120" height="6" rx="3" fill="url(#accent)"/>
+  <text x="72" y="262" fill="#CBD5E1" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26">Products shipped end to end: design, frontend, API, infra.</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#E2E8F0">
+    <rect x="880" y="96" width="320" height="140" rx="14" fill="#0F172A" stroke="#1E293B"/>
+    <circle cx="904" cy="120" r="6" fill="#F87171"/><circle cx="924" cy="120" r="6" fill="#FBBF24"/><circle cx="944" cy="120" r="6" fill="#34D399"/>
+    <text x="904" y="164"><tspan fill="#2DD4BF">$</tspan> make test</text>
+    <text x="904" y="194" fill="#94A3B8">all green</text>
+    <text x="904" y="222"><tspan fill="#2DD4BF">$</tspan> ship <tspan fill="#60A5FA">--today</tspan></text>
+  </g>
+</svg>
