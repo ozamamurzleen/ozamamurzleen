@@ -26,6 +26,10 @@ Shipped and running, not demos.
 - 🛋️ **[Interior](https://interior.frontendex.com)** · Frontendex Studio: redesign a room from one photo and keep editing it, no drawing the room by hand
 - 🏢 **[Frontendex](https://frontendex.com)** · product studio: design, frontend and full-stack builds for startups and teams
 
+## Currently building
+
+- 🌳 **[Chhaon Talay](https://hanianoorworld.com/chhaon-talay)** · premium flexible childcare in Lahore: book by the hour, the day or the evening, watch your child's room live, and pick up with a one-time code. Parent app, staff tablet and admin console; founding families are signing up now
+
 ## How I build
 
 - One monorepo, three apps on one API: React 19 + Vite + shadcn/ui on the front, FastAPI + Postgres + Redis behind, self-hosted LiveKit for calls, Hocuspocus for live boards
