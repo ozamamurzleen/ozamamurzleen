@@ -16,7 +16,7 @@
   <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
   <circle cx="1120" cy="70" r="180" fill="#2DD4BF" fill-opacity="0.08"/>
   <circle cx="1010" cy="300" r="140" fill="#60A5FA" fill-opacity="0.08"/>
-  <text x="72" y="118" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="2">FOUNDER · FRONTENDEX · PAKISTAN</text>
+  <text x="72" y="118" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="2">FOUNDER · FRONTENDEX · LAHORE</text>
   <text x="70" y="190" fill="#F8FAFC" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700">Osama Mursleen</text>
   <rect x="72" y="214" width="120" height="6" rx="3" fill="url(#accent)"/>
   <text x="72" y="262" fill="#CBD5E1" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26">Products shipped end to end: design, frontend, API, infra.</text>

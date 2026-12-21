@@ -4,7 +4,7 @@
 
 # Hi, I'm Osama 👋
 
-📍 **Pakistan** · 🛠️ **Founder, [Frontendex](https://frontendex.com)** · 🤖 **Agent-native builder**
+📍 **Lahore, Pakistan** · 🛠️ **Founder, [Frontendex](https://frontendex.com)** · 🤖 **Agent-native builder**
 
 I take a product from a blank page to people paying for it: the spec, the design, the frontend, the API, the infra and the security pass. One person, a fleet of Claude Code agents, and a rule that nothing ships without tests.
 
@@ -70,9 +70,15 @@ Shipped and running right now, not demos.
 
 ## Connect with me
 
-Best place for anything real, whether a project, a partnership or a question: the studio.
+I'm most active on LinkedIn and X: that's the best place to reach me for a project, a partnership or just talking shop.
 
 <p align="left">
+  <a href="https://www.linkedin.com/in/osama-mursleen-20055456/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/o_mursleen"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://frontendex.com"><img src="https://img.shields.io/badge/Frontendex-Visit-111111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://stackoverflow.com/users/2633871/maverickosama92"><img src="https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" /></a>
 </p>
+
+🔗 [linkedin.com/in/osama-mursleen-20055456](https://www.linkedin.com/in/osama-mursleen-20055456/)
+🐦 [@o_mursleen](https://x.com/o_mursleen)
+🌐 [frontendex.com](https://frontendex.com)
