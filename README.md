@@ -20,6 +20,10 @@ Shipped and running, not demos.
 
 - 📚 **[KnowInn](https://app.knowinn.com)** · study rooms for ages 13+: a shared board, PDFs, video calls and watching a lecture together, with end-to-end encrypted calls. *Checked In. Learn Together.*
 - 🧒 **[KnowInn Kids](https://kids.knowinn.com)** · the same idea for ages 5 to 12, with parents in charge
+- 🧾 **[Slipwise](https://app.slipwise.frontendex.com)** · turns a payroll sheet into branded, signed salary slips, with tax presets built in
+- 🔎 **[Skuma](https://app.skuma.frontendex.com)** · give it a product sheet and the maker's site; it finds every SKU, checks the exact match and fills image, spec, install and warranty links, flagging only the rows a person needs to look at
+- 🪞 **[Mirror](https://mirror.frontendex.com)** · Frontendex Studio: upload your own photo, add clothes and accessories from a file or a shop link, and see them in several poses. Adults only, consent first
+- 🛋️ **[Interior](https://interior.frontendex.com)** · Frontendex Studio: redesign a room from one photo and keep editing it, no drawing the room by hand
 - 🏢 **[Frontendex](https://frontendex.com)** · product studio: design, frontend and full-stack builds for startups and teams
 
 ## How I build
